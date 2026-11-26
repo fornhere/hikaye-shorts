@@ -1,0 +1,52 @@
+{
+  "_aciklama": "__AD__ çekim tablosu. Alanlar: ~/.claude/skills/hikaye-shorts/references/montaj.md. Göreli yollar bu dosyanın klasörüne (montaj/) göredir.",
+  "ayar": {
+    "genislik": 1080,
+    "yukseklik": 1920,
+    "fps": 30,
+    "anlatim": "../anlatim.wav",
+    "kelimeler": "../zaman/anlatim.json",
+    "kare_klasoru": "../kare",
+    "hareket_klasoru": "../hareket",
+    "klip_klasoru": "klip",
+    "ses_klasoru": "ses",
+    "cikti": "__AD__.mp4",
+    "sure": 62.0,
+    "nefes": 1.0,
+    "keskinlik": 0.35,
+    "gecis": {"erime_sure": 0.3, "ucus_sure": 0.5, "ucus_zoom": 2.2, "bulaniklik_ornek": 12, "bulaniklik_perde": 0.5},
+    "altyazi": {"boyut": 92, "kontur": 9, "agirlik": "ExtraBold", "orta_y": 1390, "azami_genislik": 820, "en_cok_kelime": 3, "en_cok_harf": 17, "bosluk_kir": 0.28, "kuyruk": 0.35, "buyuk_harf": false, "pop": 0.07},
+    "muzik": {"db": -20, "konusmada_kis_db": -6},
+    "ses_lufs": -14,
+    "anlatim_lufs": -16,
+    "anlatim_zinciri": "acompressor=threshold=-30dB:ratio=4:attack=2:release=100:knee=6,alimiter=limit=0.5:attack=1:release=40:level=disabled"
+  },
+  "cekimler": [
+    {"no": 1, "bas": 0.0, "son": 3.0, "kare": "01", "tur": "HAREKET", "gecis": "kes",
+     "not": "KANCA: eylemin içinde yakın açılış -> geri açılma (klip yoksa bu kamera kullanılır)",
+     "kamera": [
+       {"t": 0.0, "x": 0.6, "y": 0.42, "z": 2.2, "r": -1.5},
+       {"u": 1.0, "x": 0.52, "y": 0.45, "z": 1.12, "r": 0.4, "egri": "io"}
+     ]
+    },
+    {"no": 2, "bas": 3.0, "son": 6.5, "kare": "02", "tur": "KAMERA", "gecis": "erime",
+     "not": "BAĞLAM: kuruluş planı, ana nesneye yaklaşma",
+     "kamera": [
+       {"u": 0.0, "x": 0.5, "y": 0.52, "z": 1.08},
+       {"u": 1.0, "x": 0.5, "y": 0.32, "z": 1.7, "egri": "io"}
+     ],
+     "ucus_hedef": {"x": 0.5, "y": 0.3}
+    },
+    {"no": 3, "bas": 6.5, "son": 9.0, "kare": "03", "tur": "KAMERA", "gecis": "ucus",
+     "not": "KESİT: mekanizma, kodla ok + darbe sarsıntısı",
+     "kamera": [
+       {"u": 0.0, "x": 0.5, "y": 0.4, "z": 1.12},
+       {"u": 1.0, "x": 0.5, "y": 0.5, "z": 1.3, "egri": "io"}
+     ],
+     "sarsinti": [{"t": 1.2, "sure": 0.5, "guc": 0.8}],
+     "katmanlar": [
+       {"tip": "ok", "bas": [0.86, 0.8], "son": [0.66, 0.6], "t0": 0.6, "buyume": 0.35, "kalinlik": 16}
+     ]
+    }
+  ]
+}
